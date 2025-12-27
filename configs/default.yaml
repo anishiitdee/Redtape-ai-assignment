@@ -1,0 +1,19 @@
+audio:
+  sample_rate: 16000
+  frame_ms: 30
+
+vad:
+  aggressiveness: 3
+  silence_trigger_ms: 800
+
+beep_detector:
+  min_beep_ms: 200
+  energy_threshold: 0.02
+  freq_stability_hz: 80
+
+decision_engine:
+  post_beep_buffer_ms: 50
+  post_phrase_buffer_ms: 300
+  silence_fallback_ms: 800
+  max_wait_seconds: 20.0
+  phrase_confidence_threshold: 0.7
